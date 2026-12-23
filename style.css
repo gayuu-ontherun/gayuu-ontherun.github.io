@@ -399,7 +399,7 @@ h2 {
 }
 
 .trip-badge.sold-out {
-  background: #fee2e2;
+  background: rgba(220, 38, 38, 0.18);
   color: #991b1b;
 }
 
